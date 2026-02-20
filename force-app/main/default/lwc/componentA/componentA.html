@@ -1,0 +1,22 @@
+<template>
+    <lightning-card title="Sender Component" icon-name="custom:custom63">
+        
+        <div class="slds-p-around_medium">
+            
+            <lightning-input 
+                label="Enter Message"
+                value={message}
+                onchange={handleChange}>
+            </lightning-input>
+
+            <lightning-button 
+                label="Send Message"
+                variant="brand"
+                onclick={sendMessage}
+                class="slds-m-top_small">
+            </lightning-button>
+
+        </div>
+
+    </lightning-card>
+</template>

@@ -1,0 +1,12 @@
+<template>
+    <lightning-card title="Using Imperative Apex">
+        <lightning-input label="Number of Accounts" type="number" onchange={handleInputChange} value={count}></lightning-input>
+        <lightning-button label="Get Accounts" onclick={handleButtonClick}></lightning-button>
+    </lightning-card>
+    <template if:true={data}>
+        <lightning-datatable data={data} columns={columns} key-field="id">
+        </lightning-datatable>
+    </template>
+    <template if:true={error}>
+        <p>{error}</p>
+</template>

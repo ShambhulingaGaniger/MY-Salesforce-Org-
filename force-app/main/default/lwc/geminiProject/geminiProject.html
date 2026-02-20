@@ -1,0 +1,48 @@
+<template>
+    <div class="chat-container">
+
+        <!-- Header -->
+        <div class="chat-header">
+            🤖 Gemini AI Assistant
+        </div>
+
+        <!-- Chat Body -->
+        <div class="chat-body">
+
+            <template for:each={messages} for:item="msg">
+                <div key={msg.id} class="message {msg.cssClass}">
+                    <div class="bubble">
+                        {msg.text}
+                    </div>
+                </div>
+            </template>
+
+            <template if:true={isLoading}>
+                <div class="message bot">
+                    <div class="bubble typing">
+                        Typing...
+                    </div>
+                </div>
+            </template>
+
+        </div>
+
+        <!-- Input Section -->
+        <div class="chat-input">
+            <lightning-input
+                type="text"
+                value={userInput}
+                onchange={handleChange}
+                onkeydown={handleKeyPress}
+                placeholder="Type your message...">
+            </lightning-input>
+
+            <lightning-button
+                label="Send"
+                variant="brand"
+                onclick={sendMessage}>
+            </lightning-button>
+        </div>
+
+    </div>
+</template>

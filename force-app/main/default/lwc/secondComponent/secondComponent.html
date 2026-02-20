@@ -1,0 +1,40 @@
+<template>
+    <lightning-card title="User Form">
+        <div class="slds-p-around_medium">
+
+            <div class="slds-grid slds-gutters">
+                <div class="slds-col">
+                    <lightning-input 
+                        label="Name" 
+                        value={name}
+                        onchange={handleNameChange}>
+                    </lightning-input>
+                </div>
+
+                <div class="slds-col">
+                    <lightning-input 
+                        type="number"
+                        label="Age" 
+                        value={age}
+                        onchange={handleAgeChange}>
+                    </lightning-input>
+                </div>
+            </div>
+
+            <lightning-button 
+                label="Submit" 
+                variant="brand"
+                onclick={handleSubmit}
+                class="slds-m-top_medium">
+            </lightning-button>
+
+            <template if:true={isSubmitted}>
+                <div class="slds-m-top_medium">
+                    <p><strong>Name:</strong> {name}</p>
+                    <p><strong>Age:</strong> {age}</p>
+                </div>
+            </template>
+
+        </div>
+    </lightning-card>
+</template>

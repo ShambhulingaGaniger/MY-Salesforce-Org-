@@ -1,0 +1,10 @@
+<template>
+    <lightning-card title="Parent Component" icon-name="standard:account">
+        <lightning-input type="text" label="Enter a value" value={inputValue} ></lightning-input>
+        <lightning-input type="Number" label="Enter a age" value={inputAge} ></lightning-input>
+        <lightning-input type="Email" label="Enter a email" value={inputEmail} ></lightning-input>
+        <lightning-button label="Submit" onclick={handleSubmit}></lightning-button>
+    </lightning-card>
+    <c-child-c-component></c-child-c-component>
+
+</template>

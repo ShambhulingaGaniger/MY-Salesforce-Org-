@@ -1,0 +1,20 @@
+<template>
+    
+    <lightning-card title="Lightning Data Server" icon-name="standard:account">
+        <lightning-record-view-form record-id={recordId} object-api-name="Account">
+            <lightning-output-field field-name="Name"></lightning-output-field>
+            <lightning-output-field field-name="Industry"></lightning-output-field>
+            <lightning-output-field field-name="Phone"></lightning-output-field>
+        </lightning-record-view-form>
+    </lightning-card>
+    <lightning-button label="Edit" onclick={handleEdit}></lightning-button>
+    <template if:true={isEdited}>
+        <lightning-record-edit-form record-id={recordId} object-api-name="Account" onsuccess={handleSave}>
+            <lightning-input-field field-name="Name"></lightning-input-field>
+            <lightning-input-field field-name="Industry"></lightning-input-field>
+            <lightning-input-field field-name="Phone"></lightning-input-field>
+            <lightning-button  variant="brand" type="submit" label="Save"></lightning-button>
+            <lightning-button variant="neutral"  label="Cancel" onclick={handleCancel}></lightning-button>
+        </lightning-record-edit-form>
+        
+</template>

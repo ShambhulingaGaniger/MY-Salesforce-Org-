@@ -1,0 +1,27 @@
+<template>
+    <lightning-card title="Track Decorator Example" icon-name="custom:custom14">
+        <div class="slds-m-around_medium">
+            <lightning-input label="Enter a Fname" onkeyup={handleFname}></lightning-input>
+            <lightning-input label="Enter a Lname" onkeyup={handleLname}></lightning-input>
+        </div>
+    </lightning-card>
+    <lightning-card title="Register student on property change" icon-name="custom:custom14">
+        <div class="slds-m-around_medium">
+            <p>First Name: {firstname}</p>
+            <p>Last Name: {lastname}</p>
+        </div>
+    </lightning-card>
+    <lightning-card title="Register student on property change" icon-name="custom:custom14">
+        <div class="slds-m-around_medium">
+            <p>First Name: {studentData.firstname}</p>
+            <p>Last Name: {studentData.lastname}</p>
+        </div>
+    </lightning-card>
+    <lightning-card title="Register student on property change" icon-name="custom:custom14">
+        <div class="slds-m-around_medium">
+            <p>First Name: {studentDataTrack.firstname}</p>
+            <p>Last Name: {studentDataTrack.lastname}</p>
+        </div>
+    </lightning-card>
+
+</template>
